@@ -4,119 +4,165 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ankit Sharma — Software Engineer</title>
-<meta name="description" content="Portfolio of Ankit Sharma, Software Engineer from Gurugram, India. Python, backend, Docker, ROS, Linux and REST APIs.">
+<meta name="description" content="Ankit Sharma, Software Engineer from Gurugram. Backend, robotics, Python, Docker, ROS, Linux and REST APIs.">
 <style>
-:root{--bg:#070d1a;--card:#0f1b33;--card2:#122240;--line:rgba(148,184,255,.16);--text:#e8eefc;--muted:#9db0d0;--accent:#38bdf8;--accent2:#2563eb}
+:root{--cream:#f4f1ea;--ink:#111110;--muted:#5c594f;--line:#d8d2c4;--accent:#c2410c}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;z-index:50;background:rgba(7,13,26,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{font-weight:800;font-size:19px;color:#fff}.logo span{color:var(--accent)}
-.nav-links{display:flex;gap:26px;flex-wrap:wrap}.nav-links a{color:var(--muted);font-weight:600;font-size:15px;transition:color .2s}.nav-links a:hover{color:#fff}
-.hero{overflow:hidden;background:radial-gradient(900px 480px at 85% -10%,rgba(56,189,248,.28),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(37,99,235,.30),transparent 60%),linear-gradient(160deg,#0a1730,#070d1a 70%);padding:104px 0 84px;border-bottom:1px solid var(--line)}
-.eyebrow{display:inline-block;letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--accent);border:1px solid rgba(56,189,248,.4);background:rgba(56,189,248,.08);padding:7px 14px;border-radius:999px}
-h1{font-size:clamp(44px,7vw,76px);line-height:1.05;font-weight:900;letter-spacing:-1.5px;margin:22px 0 10px;color:#fff}
-h1 .grad{background:linear-gradient(90deg,var(--accent),#818cf8);-webkit-background-clip:text;background-clip:text;color:transparent}
-.role{font-size:clamp(20px,3vw,27px);font-weight:700;color:#cfe2ff}
-.tag{max-width:680px;color:var(--muted);font-size:18px;margin:16px 0 8px}
-.loc{color:var(--muted);margin-bottom:32px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 26px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .2s,box-shadow .2s,border-color .2s}
-.btn.primary{background:linear-gradient(90deg,var(--accent2),var(--accent));color:#fff;box-shadow:0 10px 30px rgba(37,99,235,.35)}
-.btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(37,99,235,.5)}
-.btn.ghost{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.03)}
-.btn.ghost:hover{transform:translateY(-2px);border-color:rgba(56,189,248,.55);color:#fff}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
-.stat{background:rgba(15,27,51,.72);border:1px solid var(--line);border-radius:16px;padding:22px}
-.stat b{display:block;font-size:26px;color:#fff;line-height:1.25}.stat span{color:var(--muted);font-size:14px}
-section{padding:76px 0 10px}
-.kicker{letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--accent)}
-h2{font-size:clamp(28px,4vw,38px);font-weight:850;letter-spacing:-.6px;color:#fff;margin:8px 0 14px}
-.lead{color:var(--muted);max-width:760px;font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
-.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.card:hover{transform:translateY(-6px);border-color:rgba(56,189,248,.55);box-shadow:0 18px 40px rgba(0,0,0,.45)}
-.card h3{color:#fff;font-size:19px;margin-bottom:8px}.card p{color:var(--muted);font-size:15px}
-.icon{font-size:26px;margin-bottom:14px}
-.group{margin-top:24px}.group h3{color:#cfe2ff;font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
-.chips li{background:rgba(56,189,248,.09);border:1px solid rgba(56,189,248,.30);color:#d6ecff;padding:8px 16px;border-radius:999px;font-weight:650;font-size:14px;transition:background .2s,transform .2s}
-.chips li:hover{background:rgba(56,189,248,.20);transform:translateY(-2px)}
-.timeline{margin-top:30px;border-left:2px solid rgba(56,189,248,.35);padding-left:28px;display:grid;gap:20px}
-.job{position:relative;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .25s,border-color .25s}
-.job:hover{transform:translateY(-4px);border-color:rgba(56,189,248,.55)}
-.job::before{content:'';position:absolute;left:-37px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(56,189,248,.18)}
-.job h3{color:#fff;font-size:20px}.when{color:var(--accent);font-weight:750;font-size:14px;margin:2px 0 8px}.job p{color:var(--muted)}
-.tags{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}.tags span{font-size:12px;font-weight:700;color:#bfe3ff;background:rgba(56,189,248,.10);border:1px solid rgba(56,189,248,.25);padding:4px 11px;border-radius:999px}
-.contact-box{margin-top:28px;text-align:center;background:radial-gradient(600px 260px at 50% -20%,rgba(56,189,248,.25),transparent 65%),linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:48px 28px}
-.contact-box p{color:var(--muted);max-width:560px;margin:0 auto 26px}
-.contact-box .btns{justify-content:center}
-footer{margin-top:76px;border-top:1px solid var(--line);padding:30px 0 42px;color:var(--muted);font-size:14px;text-align:center}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font-family:'Helvetica Neue',Helvetica,Arial,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+nav{position:sticky;top:0;z-index:50;background:rgba(244,241,234,.88);backdrop-filter:blur(12px)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.4px}.logo span{color:var(--accent)}
+.pill-nav{display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px;box-shadow:0 6px 24px rgba(17,17,16,.06)}
+.pill-nav a{padding:8px 18px;border-radius:999px;font-weight:600;font-size:14.5px;color:var(--muted);transition:all .25s;white-space:nowrap}
+.pill-nav a:hover{color:var(--ink)}
+.pill-nav a.active{background:var(--ink);color:#fff}
+.hero{padding:clamp(40px,6vw,84px) 0 clamp(56px,7vw,96px)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,72px);align-items:center}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.eyebrow b{color:var(--accent)}
+h1{font-size:clamp(56px,8.5vw,118px);line-height:.98;font-weight:850;letter-spacing:-.035em;margin:20px 0 24px}
+h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:560px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:15px;border:1.5px solid var(--ink);transition:all .25s}
+.btn.black{background:var(--ink);color:#fff}.btn.black:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px)}
+.btn.ghost:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.portrait{position:relative}
+.portrait img{width:100%;height:clamp(420px,58vw,640px);object-fit:cover;object-position:top center;border-radius:28px;display:block;filter:saturate(.92)}
+.portrait::after{content:'Ankit Sharma — Gurugram, India';position:absolute;left:18px;bottom:18px;background:rgba(17,17,16,.82);color:#fff;font-size:13px;font-weight:650;padding:8px 16px;border-radius:999px;backdrop-filter:blur(6px)}
+.marquee{border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);padding:16px 0;overflow:hidden;white-space:nowrap}
+.marquee-track{display:inline-block;animation:scroll 26s linear infinite;font-weight:800;font-size:clamp(18px,2.4vw,26px);letter-spacing:-.02em;text-transform:uppercase}
+.marquee-track span{margin:0 18px}.marquee-track i{color:var(--accent);font-style:normal}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:clamp(72px,9vw,120px) 0 10px}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:36px}
+.sec-head .no{font-weight:800;color:var(--accent);font-size:15px}
+.sec-head h2{font-size:clamp(15px,2vw,17px);letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+.statement{font-size:clamp(36px,5.6vw,72px);line-height:1.08;font-weight:820;letter-spacing:-.03em;max-width:980px}
+.statement em{font-style:normal;color:var(--accent)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);margin-top:48px;align-items:start}
+.about-grid p{font-size:18px;color:var(--muted)}
+.about-grid p+p{margin-top:16px}
+.about-grid img{width:100%;height:420px;object-fit:cover;object-position:top center;border-radius:24px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1.5px solid var(--ink)}
+.stat{padding:26px 20px 6px 0}.stat b{display:block;font-size:clamp(30px,4vw,46px);letter-spacing:-.03em;line-height:1.1}.stat span{color:var(--muted);font-size:14.5px}
+.row{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:30px 14px;border-top:1px solid var(--line);transition:background .25s,padding-left .25s;border-radius:4px}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row:hover{background:#fff;padding-left:26px}
+.row .num{font-weight:800;color:var(--accent);font-size:15px}
+.row h3{font-size:clamp(22px,3.4vw,36px);font-weight:800;letter-spacing:-.025em;line-height:1.15}
+.row p{color:var(--muted);margin-top:6px;max-width:640px}
+.row .arrow{font-size:28px;transition:transform .25s}.row:hover .arrow{transform:translate(4px,-4px);color:var(--accent)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.tags span{font-size:12.5px;font-weight:700;border:1px solid var(--line);background:#fff;padding:5px 13px;border-radius:999px}
+.svc{display:grid;grid-template-columns:70px 1fr 1.2fr;gap:20px;align-items:baseline;padding:26px 14px;border-top:1px solid var(--line);transition:background .25s,padding-left .25s}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc:hover{background:#fff;padding-left:26px}
+.svc .num{font-weight:800;color:var(--accent);font-size:15px}
+.svc h3{font-size:clamp(21px,3vw,32px);font-weight:800;letter-spacing:-.025em}
+.svc p{color:var(--muted)}
+.exp{display:grid;grid-template-columns:1fr auto;gap:16px;padding:28px 14px;border-top:1px solid var(--line);transition:background .25s}
+.exp:last-child{border-bottom:1px solid var(--line)}.exp:hover{background:#fff}
+.exp h3{font-size:clamp(20px,2.8vw,30px);font-weight:800;letter-spacing:-.02em}
+.exp p{color:var(--muted);margin-top:4px;max-width:680px}
+.exp .when{font-weight:750;color:var(--accent);white-space:nowrap;font-size:15px;padding-top:8px}
+.contact{text-align:left;padding-bottom:clamp(72px,9vw,120px)}
+.contact h2.big{font-size:clamp(48px,8vw,104px);line-height:1;font-weight:850;letter-spacing:-.035em}
+.contact h2.big em{font-style:normal;color:var(--accent)}
+.contact p{color:var(--muted);font-size:18px;margin:22px 0 6px;max-width:600px}
+footer{border-top:1.5px solid var(--ink);padding:28px 0 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
 .reveal.visible{opacity:1;transform:none}
-@media(max-width:720px){.stats{grid-template-columns:1fr}.nav-links{gap:14px}.nav-links a{font-size:13px}.logo{font-size:16px}.hero{padding:72px 0 60px}section{padding:56px 0 6px}.timeline{padding-left:22px}.job::before{left:-31px}}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.portrait img{height:460px}.about-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.row{grid-template-columns:44px 1fr}.row .arrow{display:none}.svc{grid-template-columns:44px 1fr}.svc p{grid-column:2}.exp{grid-template-columns:1fr}.pill-nav a{padding:7px 12px;font-size:13px}.logo{display:none}.nav-in{justify-content:center}}
 </style>
 </head>
 <body>
 <nav><div class="wrap nav-in">
-<a class="logo" href="#top">Ankit<span>.</span>Sharma</a>
-<div class="nav-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+<a class="logo" href="#home">Ankit Sharma<span>.</span></a>
+<div class="pill-nav" id="pillNav">
+<a href="#home" class="active">Home</a><a href="#about">About</a><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a>
+</div>
 </div></nav>
-<header class="hero" id="top"><div class="wrap">
-<span class="eyebrow">Software Engineer · Gurugram, India</span>
-<h1>Ankit <span class="grad">Sharma</span></h1>
-<p class="role">I build with Python — backend systems &amp; robotics.</p>
-<p class="tag">From deploying autonomous mobile robots with Docker, ROS and Linux to building IVR and REST API backends, I turn practical problems into reliable software.</p>
-<p class="loc">📍 Gurugram, India</p>
+<header class="hero" id="home"><div class="wrap hero-grid">
+<div>
+<p class="eyebrow"><b>●</b>&nbsp; Ankit Sharma — Software Engineer, Gurugram</p>
+<h1>Backend.<br>Robotics.<br><em>Systems.</em></h1>
+<p class="lead">Building software that ships — from autonomous mobile robots running Docker, ROS and Linux, to IVR and REST API backends in Python.</p>
 <div class="btns">
-<a class="btn primary" href="#projects">View Projects</a>
+<a class="btn black" href="#work">View Work ↓</a>
 <a class="btn ghost" href="#contact">Contact</a>
 <a class="btn ghost" href="https://github.com/ankit-sharma-gurgaon">GitHub</a>
 <a class="btn ghost" href="https://www.linkedin.com/in/ankit-sharma">LinkedIn</a>
 </div>
+</div>
+<div class="portrait"><img src="dp-black-suit.jpg" alt="Portrait of Ankit Sharma"></div>
+</div></header>
+<div class="marquee"><div class="marquee-track">
+<span>Python</span><i>✦</i><span>Docker</span><i>✦</i><span>ROS</span><i>✦</i><span>Linux</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Robotics</span><i>✦</i><span>Backend</span><i>✦</i>
+<span>Python</span><i>✦</i><span>Docker</span><i>✦</i><span>ROS</span><i>✦</i><span>Linux</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Robotics</span><i>✦</i><span>Backend</span><i>✦</i>
+</div></div>
+<main class="wrap">
+<section id="about" class="reveal">
+<div class="sec-head"><span class="no">01</span><h2>About</h2></div>
+<p class="statement">One year of making <em>robots and APIs</em> work in the real world.</p>
+<div class="about-grid">
+<div>
+<p>At Hi-Tech Robotic Systemz, I deployed and configured autonomous mobile robots — hands-on with Python, Docker, ROS and Linux, including robot setup and UI configuration.</p>
+<p>As a Voice Technology Intern, I worked on the backend of IVR systems and REST APIs. I like practical software, automating repetitive work, and I am learning modern web development with HTML, CSS, JavaScript and React basics.</p>
+</div>
+<img src="dp-black-suit.jpg" alt="Ankit Sharma">
+</div>
 <div class="stats">
-<div class="stat"><b>1+ year</b><span>Experience deploying autonomous mobile robots</span></div>
+<div class="stat"><b>1+ year</b><span>Deploying autonomous mobile robots</span></div>
 <div class="stat"><b>2 months</b><span>Backend internship — IVR &amp; REST APIs</span></div>
 <div class="stat"><b>Python · Docker · ROS</b><span>Core stack, on Linux</span></div>
 </div>
-</div></header>
-<main class="wrap">
-<section id="about" class="reveal"><p class="kicker">About</p><h2>Engineer first, learner always</h2>
-<p class="lead">I have 1 year of experience deploying autonomous mobile robots using Python, Docker, ROS and Linux, plus a 2-month backend internship working with IVR systems and REST APIs. I enjoy building practical software, automating repetitive work and learning modern web technologies.</p></section>
-<section id="skills" class="reveal"><p class="kicker">Skills</p><h2>What I work with</h2>
-<div class="group"><h3>Languages</h3><ul class="chips"><li>Python</li><li>JavaScript</li></ul></div>
-<div class="group"><h3>Backend</h3><ul class="chips"><li>REST APIs</li><li>IVR Systems</li></ul></div>
-<div class="group"><h3>Tools</h3><ul class="chips"><li>Docker</li><li>ROS</li><li>Linux</li><li>Git &amp; GitHub</li></ul></div>
-<div class="group"><h3>Web</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>React basics</li></ul></div>
-<div class="group"><h3>Data</h3><ul class="chips"><li>Pandas</li><li>NumPy</li></ul></div></section>
-<section id="experience" class="reveal"><p class="kicker">Experience</p><h2>Where I have worked</h2>
-<div class="timeline">
-<div class="job"><h3>Voice Technology Intern</h3><p class="when">April 2026 – May 2026</p><p>Backend internship focused on IVR systems and REST APIs — building and supporting voice-technology services.</p><div class="tags"><span>IVR</span><span>REST APIs</span><span>Backend</span></div></div>
-<div class="job"><h3>Hi-Tech Robotic Systemz</h3><p class="when">June 2021 – June 2022</p><p>Deployed and configured autonomous mobile robots, working hands-on with Python, Docker, ROS and Linux — including robot setup and UI configuration.</p><div class="tags"><span>Python</span><span>Docker</span><span>ROS</span><span>Linux</span></div></div>
-</div></section>
-<section id="projects" class="reveal"><p class="kicker">Projects</p><h2>Things I have built &amp; done</h2>
-<div class="grid">
-<div class="card"><div class="icon">🐍</div><h3>Python Data-Preparation Automation for AI/ML</h3><p>Automated data-preparation workflows in Python, using Pandas and NumPy to clean and prepare datasets for AI/ML work.</p><div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span></div></div>
-<div class="card"><div class="icon">🤖</div><h3>Robot Setup &amp; UI Configuration</h3><p>Configured autonomous mobile robots and their user interfaces for deployment, using Docker, ROS and Linux.</p><div class="tags"><span>Docker</span><span>ROS</span><span>Linux</span></div></div>
-<div class="card"><div class="icon">📊</div><h3>Deloitte Australia Data Analytics Simulation</h3><p>Completed a data analytics simulation — analysing data and presenting clear, useful insights.</p><div class="tags"><span>Data Analytics</span></div></div>
-</div></section>
-<section id="education" class="reveal"><p class="kicker">Education</p><h2>Background</h2>
-<div class="grid"><div class="card"><div class="icon">🎓</div><h3>Diploma in Computer Science</h3><p>DPG Institute · 2019–2021</p></div></div></section>
-<section id="contact" class="reveal"><p class="kicker">Contact</p><h2>Let us connect</h2>
-<div class="contact-box"><p>Open to software engineering opportunities and interesting problems. The fastest way to reach me is email.</p>
+</section>
+<section id="work" class="reveal">
+<div class="sec-head"><span class="no">02</span><h2>Work</h2></div>
+<div class="row"><span class="num">/01</span><div><h3>Python Data-Preparation Automation</h3><p>Automated data-preparation workflows for AI/ML — cleaning and preparing datasets with Pandas and NumPy.</p><div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>AI/ML</span></div></div><span class="arrow">↗</span></div>
+<div class="row"><span class="num">/02</span><div><h3>Robot Setup &amp; UI Configuration</h3><p>Configuring autonomous mobile robots and their interfaces for real-world deployment.</p><div class="tags"><span>Docker</span><span>ROS</span><span>Linux</span><span>Robotics</span></div></div><span class="arrow">↗</span></div>
+<div class="row"><span class="num">/03</span><div><h3>Deloitte Data Analytics Simulation</h3><p>Data analytics simulation with Deloitte Australia — analysing data and presenting clear insights.</p><div class="tags"><span>Data Analytics</span><span>Insights</span></div></div><span class="arrow">↗</span></div>
+</section>
+<section id="services" class="reveal">
+<div class="sec-head"><span class="no">03</span><h2>Services / Skills</h2></div>
+<div class="svc"><span class="num">/01</span><h3>Python</h3><p>Automation, scripting and backend logic — my primary language.</p></div>
+<div class="svc"><span class="num">/02</span><h3>REST APIs &amp; IVR</h3><p>Backend services for voice technology and API-driven systems.</p></div>
+<div class="svc"><span class="num">/03</span><h3>Docker &amp; Linux</h3><p>Containerised deployments and Linux system configuration.</p></div>
+<div class="svc"><span class="num">/04</span><h3>ROS &amp; Robotics</h3><p>Autonomous mobile robot deployment, setup and UI configuration.</p></div>
+<div class="svc"><span class="num">/05</span><h3>Web</h3><p>HTML, CSS, JavaScript and React basics — clean, responsive pages like this one.</p></div>
+<div class="svc"><span class="num">/06</span><h3>Data</h3><p>Pandas and NumPy for data preparation and analysis.</p></div>
+</section>
+<section id="experience" class="reveal">
+<div class="sec-head"><span class="no">04</span><h2>Experience &amp; Education</h2></div>
+<div class="exp"><div><h3>Voice Technology Intern</h3><p>Backend internship — IVR systems and REST APIs.</p></div><span class="when">Apr 2026 – May 2026</span></div>
+<div class="exp"><div><h3>Hi-Tech Robotic Systemz</h3><p>Deploying autonomous mobile robots with Python, Docker, ROS and Linux.</p></div><span class="when">Jun 2021 – Jun 2022</span></div>
+<div class="exp"><div><h3>Diploma in Computer Science</h3><p>DPG Institute</p></div><span class="when">2019 – 2021</span></div>
+</section>
+<section id="contact" class="contact reveal">
+<div class="sec-head"><span class="no">05</span><h2>Contact</h2></div>
+<h2 class="big">Let&rsquo;s work<br><em>together.</em></h2>
+<p>Open to software engineering opportunities and interesting problems. The fastest way to reach me is email.</p>
 <div class="btns">
-<a class="btn primary" href="mailto:9990977113ankit@gmail.com">9990977113ankit@gmail.com</a>
-<a class="btn ghost" href="https://www.linkedin.com/in/ankit-sharma">LinkedIn</a>
-<a class="btn ghost" href="https://github.com/ankit-sharma-gurgaon">GitHub</a>
-</div></div></section>
+<a class="btn black" href="mailto:9990977113ankit@gmail.com">9990977113ankit@gmail.com</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/ankit-sharma">LinkedIn ↗</a>
+<a class="btn ghost" href="https://github.com/ankit-sharma-gurgaon">GitHub ↗</a>
+</div>
+</section>
 </main>
-<footer><div class="wrap">© Ankit Sharma · Software Engineer · Gurugram, India<br>Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</div></footer>
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;width:100%">
+<span>© Ankit Sharma — Software Engineer, Gurugram, India</span>
+<span>Built with HTML, CSS &amp; JavaScript · GitHub Pages</span>
+</div></footer>
 <script>
-const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}})},{threshold:.12});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const links=document.querySelectorAll('#pillNav a');
+links.forEach(a=>a.addEventListener('click',()=>{links.forEach(x=>x.classList.remove('active'));a.classList.add('active')}));
+const secs=['home','about','work','services','contact'];
+window.addEventListener('scroll',()=>{let cur='home';secs.forEach(id=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=140)cur=id});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur))},{passive:true});
 </script>
 </body>
 </html>
